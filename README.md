@@ -394,13 +394,6 @@ Mean performance and standard deviation across outer cross-validation folds.
 
 [View vector version (SVG)](feature_group_stability.svg)
 
-### 4. Permutation Importance vs. SHAP
-
-Comparison of feature rankings obtained from the two explainability approaches.
-
-![Permutation and SHAP Comparison](permutation_shap_comparison.png)
-
-[View vector version (SVG)](permutation_shap_comparison.svg)
 
 ---
 
@@ -436,8 +429,8 @@ pip install numpy pandas matplotlib scikit-learn shap xgboost openpyxl jupyter
 ### Clone the Repository
 
 ~~~bash
-git clone <repository-url>
-cd PCOS-Machine-Learning
+git clone https://github.com/ParnianNazari/PCOS-Prediction-Using-Machine-Learning.git
+cd PCOS-Prediction-Using-Machine-Learning
 ~~~
 
 ### Launch Jupyter Notebook
